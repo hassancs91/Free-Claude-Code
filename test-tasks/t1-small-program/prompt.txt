@@ -1,0 +1,3 @@
+Create a Python file named wordfreq.py with one function, top_words(text, n).
+Rules: lowercase the text; a word is a run of the letters a to z (anything else separates words); return a list of (word, count) tuples for the n most frequent words, ordered by count from high to low, and by the word from a to z when counts are equal; if n is 0 or less return an empty list.
+Also create test_wordfreq.py with at least five tests using unittest. Run the tests with "python -m unittest" and fix the code until they all pass. Use only the standard library. When done, say "done" and how many tests pass.

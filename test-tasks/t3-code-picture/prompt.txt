@@ -1,0 +1,2 @@
+Create one file named scene.html: an animated picture drawn only with code. Everything must be inside this one file (no images, no libraries, no links to the internet).
+The scene: a night sky with at least 50 stars that twinkle, a moon, dark hills at the bottom, and a small rocket that flies across the sky again and again. Draw it on a single <canvas> element that is at least 800 by 450 pixels, animated with requestAnimationFrame. Make it look as good as you can. When done, say "done".

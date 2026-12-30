@@ -1,0 +1,1 @@
+This folder holds a small Python project (read README.md). Some of its tests fail. Run "python -m unittest", find the bugs in the shop/ folder and fix them so the code does what README.md says. Do not change anything in the tests/ folder. When every test passes, say "done" and list each bug you fixed in one line.

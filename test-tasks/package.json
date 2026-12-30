@@ -1,0 +1,9 @@
+{
+  "name": "free-claude-code-checks",
+  "private": true,
+  "type": "module",
+  "description": "The browser that the checks use. Only needed for the tasks with a web page.",
+  "dependencies": {
+    "playwright": "1.65.2"
+  }
+}

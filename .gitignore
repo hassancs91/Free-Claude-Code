@@ -1,0 +1,7 @@
+__pycache__/
+node_modules/
+test-tasks/runs/
+# Your copies with a real key in them. Never commit a key.
+.claude/
+*.key
+.env

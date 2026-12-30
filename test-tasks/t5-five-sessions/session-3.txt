@@ -1,0 +1,9 @@
+This folder holds a task board app (index.html, style.css, app.js) that was built in earlier sessions. Read the files first. Everything that works now must keep working, and the ids and classes already used must stay. No libraries, no internet.
+
+Add in this session:
+- select#priority beside #title, with the options Low, Normal and High; Normal is chosen by default and after every add. A new card takes the chosen priority.
+- Each card carries one of the classes prio-low, prio-normal or prio-high, and shows its priority in a span.prio.
+- Inside each column the cards are ordered High first, then Normal, then Low; cards of the same priority keep the order they were added in.
+- input#search filters the board while typing: only cards whose title contains the text (upper or lower case does not matter) are shown, in every column. The other cards are not in the page or are hidden, and each span.count shows the number of cards shown. An empty search shows everything.
+- Cards saved before this session have no priority: they count as Normal.
+Update README.md. When done, say "done".

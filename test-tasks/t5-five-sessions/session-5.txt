@@ -1,0 +1,7 @@
+This folder holds a task board app (index.html, style.css, app.js) that was built in earlier sessions. Read the files first. Everything that works now must keep working, and the ids and classes already used must stay. No libraries, no internet.
+
+Add in this session:
+- textarea#data, button#export and button#import. #export writes the whole board into #data as JSON. #import replaces the whole board with the JSON in #data, saves it and shows it. What #export writes must be accepted by #import.
+- If #data does not hold valid JSON of a board, #import changes nothing and shows a message in #error.
+- button#theme switches a dark theme on and off by putting the class dark on body. The choice is saved in localStorage under the key "theme" and is still there after a reload. The dark theme must really look dark.
+Update README.md. When done, say "done".

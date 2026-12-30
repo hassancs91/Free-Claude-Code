@@ -1,0 +1,12 @@
+Build a small expense tracker as one file named index.html (HTML, CSS and JavaScript inside it; no libraries, no internet). It must keep its data in localStorage under the key "expenses" so the list is still there after the page is reloaded. Make it look clean and modern.
+
+A test script will click through the page, so use exactly these ids and classes:
+- input#desc (text), input#amount (number), select#category with the options Food, Transport and Other, and button#add.
+- Clicking #add adds the expense to ul#list as one li. Each li shows the description, the category and the amount with 2 decimals, and holds a button.edit and a button.delete.
+- An empty description, or an amount that is empty, zero or negative, adds nothing and shows a message in #error. A good add clears #error and empties #desc and #amount.
+- #total always shows the sum of the expenses that are shown, with 2 decimals (for example 12.50).
+- select#filter with the options All, Food, Transport and Other shows only that category in the list, and #total follows it.
+- button.delete removes that expense.
+- button.edit puts that expense's values back into #desc, #amount and #category; clicking #add then saves the change to the same expense instead of adding a new one.
+- svg#chart (or canvas#chart) shows a bar per category with its total; with svg, draw one rect per category that has expenses.
+When done, say "done".

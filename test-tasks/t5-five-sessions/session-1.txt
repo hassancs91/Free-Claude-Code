@@ -1,0 +1,9 @@
+Build the first version of a task board as three files: index.html, style.css and app.js (plain HTML, CSS and JavaScript; no libraries, no internet; index.html loads the other two). More features will be added in later sessions, so keep the code tidy, and write a short README.md that says how the code is organised. Make it look clean and modern.
+
+A test script will click through the page, so use exactly these ids and classes:
+- Three columns: section#todo, section#doing and section#done. Each holds a heading with a span.count, and a ul.cards.
+- input#title and button#add. Clicking #add (or pressing Enter in #title) adds a card to the Todo column: an li.card with the title in a span.title. A good add empties #title and clears #error.
+- An empty title (or only spaces) adds nothing and shows a message in #error.
+- Each span.count shows the number of cards in its column.
+- The board is saved in localStorage under the key "board", so it is still there after a reload.
+When done, say "done".

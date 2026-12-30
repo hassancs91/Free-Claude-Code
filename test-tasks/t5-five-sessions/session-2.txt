@@ -1,0 +1,8 @@
+This folder holds a task board app (index.html, style.css, app.js) that was built in earlier sessions. Read the files first. Everything that works now must keep working, and the ids and classes already used must stay. No libraries, no internet.
+
+Add in this session:
+- Every card gets a button.left and a button.right that move it one column (Todo, Doing, Done). A card cannot go left of Todo or right of Done: there the button is disabled.
+- Every card gets a button.delete that removes it.
+- Every card gets a button.edit. Clicking it replaces the title with an input.edit-input holding the title; pressing Enter saves the new title, pressing Escape keeps the old one. An empty new title keeps the old one.
+- Moves, edits and deletes are saved like the rest, and the counts follow.
+Update README.md. When done, say "done".
